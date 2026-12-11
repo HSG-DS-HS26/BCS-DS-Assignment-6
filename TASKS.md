@@ -4,7 +4,7 @@ Course: Distributed Systems
 
 **Deadline: December 23, 2026, at 23:59 CET.**
 
-**IMPORTANT**: This is a one-week assignment. However, you have two weeks to complete it.
+**IMPORTANT**: This is a one-week assignment. However, you have nearly two weeks to complete it.
 
 One group member should create a private repository from the template and grant the other member **Write** access. Enter both students' details in the table below.
 
