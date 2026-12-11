@@ -1,0 +1,14 @@
+{
+  "name": "Distributed Knowledge Graphs",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "node",
+  "postCreateCommand": "npm --prefix Task3 install",
+  "forwardPorts": [5000],
+  "portsAttributes": {
+    "5000": {
+      "label": "Task 3 Solid Movies"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "solid-movies",
+  "version": "1.0.0",
+  "description": "An application to read movies from Solid",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "@comunica/query-sparql": "^5.5.1",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  }
+}
